@@ -1,0 +1,11 @@
+test_clean (test_analysis.TestOlympiad.test_clean) ... ok
+test_hypotheses (test_analysis.TestOlympiad.test_hypotheses) ... ok
+test_metrics (test_analysis.TestOlympiad.test_metrics) ... ok
+test_summary (test_analysis.TestOlympiad.test_summary) ... ok
+test_dashboard_and_filters (test_dashboard.TestDashboard.test_dashboard_and_filters) ... 2026-12-24 13:43:43.914 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.186s
+
+OK

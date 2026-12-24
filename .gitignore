@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.idea/
+.streamlit/secrets.toml
+# Уберите следующие исключения только если публикация датасета разрешена:
+data/olympiad_results.csv
+data/olympiad_cleaned.csv
+/models/

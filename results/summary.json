@@ -1,0 +1,643 @@
+{
+  "summary": {
+    "participants": 7928,
+    "regions": 10,
+    "schools": 590,
+    "mean_score": 5.547174571140262,
+    "median_score": 6.0,
+    "max_score_count": 68,
+    "zero_score_count": 196,
+    "mean_duration": 847.2700554994955,
+    "median_duration": 849.0,
+    "mean_task_time": 73.50446337109746,
+    "mean_answered": 11.526362260343088,
+    "solve_rate_all": 0.4622645475950219,
+    "solve_rate": 0.4812597804795308,
+    "skip_rate": 0.039469811638076016,
+    "full_completion": 0.615539858728557,
+    "disconnect_rate": 0.1748234106962664
+  },
+  "cleaning": [
+    {
+      "Этап": "Исходные записи",
+      "Записей": 8037,
+      "Удалено": 0
+    },
+    {
+      "Этап": "После удаления дублей",
+      "Записей": 8000,
+      "Удалено": 37
+    },
+    {
+      "Этап": "После проверки целостности",
+      "Записей": 8000,
+      "Удалено": 0
+    },
+    {
+      "Этап": "После исключения быстрых сессий",
+      "Записей": 7928,
+      "Удалено": 72
+    }
+  ],
+  "tasks": [
+    {
+      "task": 1,
+      "participants": 7928,
+      "answered": 7610,
+      "correct": 2265.0,
+      "mean_time": 64.13153745072273,
+      "median_time": 64.0,
+      "incorrect": 5345.0,
+      "skipped": 318,
+      "solve_rate": 0.297634691195795,
+      "solve_rate_all": 0.2856962663975782,
+      "skip_rate": 0.040110998990918266,
+      "median_wrong": 64.0,
+      "median_right": 63.0
+    },
+    {
+      "task": 2,
+      "participants": 7928,
+      "answered": 7588,
+      "correct": 2872.0,
+      "mean_time": 69.14127569847128,
+      "median_time": 69.0,
+      "incorrect": 4716.0,
+      "skipped": 340,
+      "solve_rate": 0.37849235635213496,
+      "solve_rate_all": 0.3622603430877901,
+      "skip_rate": 0.042885973763874874,
+      "median_wrong": 69.5,
+      "median_right": 69.0
+    },
+    {
+      "task": 3,
+      "participants": 7928,
+      "answered": 7614,
+      "correct": 2581.0,
+      "mean_time": 66.04767533490937,
+      "median_time": 66.0,
+      "incorrect": 5033.0,
+      "skipped": 314,
+      "solve_rate": 0.33898082479642766,
+      "solve_rate_all": 0.32555499495459134,
+      "skip_rate": 0.03960645812310797,
+      "median_wrong": 66.0,
+      "median_right": 66.0
+    },
+    {
+      "task": 4,
+      "participants": 7928,
+      "answered": 7621,
+      "correct": 4514.0,
+      "mean_time": 78.79018501508989,
+      "median_time": 78.0,
+      "incorrect": 3107.0,
+      "skipped": 307,
+      "solve_rate": 0.5923107203779031,
+      "solve_rate_all": 0.5693743693239153,
+      "skip_rate": 0.03872351160443996,
+      "median_wrong": 79.0,
+      "median_right": 78.0
+    },
+    {
+      "task": 5,
+      "participants": 7928,
+      "answered": 7630,
+      "correct": 4874.0,
+      "mean_time": 81.23106159895151,
+      "median_time": 81.0,
+      "incorrect": 2756.0,
+      "skipped": 298,
+      "solve_rate": 0.6387942332896461,
+      "solve_rate_all": 0.6147830474268415,
+      "skip_rate": 0.0375882946518668,
+      "median_wrong": 81.0,
+      "median_right": 81.0
+    },
+    {
+      "task": 6,
+      "participants": 7928,
+      "answered": 7602,
+      "correct": 3427.0,
+      "mean_time": 71.71283872665089,
+      "median_time": 71.0,
+      "incorrect": 4175.0,
+      "skipped": 326,
+      "solve_rate": 0.4508024204156801,
+      "solve_rate_all": 0.43226538849646823,
+      "skip_rate": 0.041120080726538846,
+      "median_wrong": 72.0,
+      "median_right": 71.0
+    },
+    {
+      "task": 7,
+      "participants": 7928,
+      "answered": 7619,
+      "correct": 4476.0,
+      "mean_time": 79.06693791836199,
+      "median_time": 79.0,
+      "incorrect": 3143.0,
+      "skipped": 309,
+      "solve_rate": 0.5874786717416984,
+      "solve_rate_all": 0.5645812310797175,
+      "skip_rate": 0.038975782038345105,
+      "median_wrong": 79.0,
+      "median_right": 79.0
+    },
+    {
+      "task": 8,
+      "participants": 7928,
+      "answered": 7612,
+      "correct": 4554.0,
+      "mean_time": 79.54637414608513,
+      "median_time": 80.0,
+      "incorrect": 3058.0,
+      "skipped": 316,
+      "solve_rate": 0.5982658959537572,
+      "solve_rate_all": 0.5744197780020182,
+      "skip_rate": 0.03985872855701312,
+      "median_wrong": 79.0,
+      "median_right": 80.0
+    },
+    {
+      "task": 9,
+      "participants": 7928,
+      "answered": 7619,
+      "correct": 2436.0,
+      "mean_time": 65.90103688148051,
+      "median_time": 66.0,
+      "incorrect": 5183.0,
+      "skipped": 309,
+      "solve_rate": 0.31972699829373935,
+      "solve_rate_all": 0.30726538849646823,
+      "skip_rate": 0.038975782038345105,
+      "median_wrong": 65.0,
+      "median_right": 66.0
+    },
+    {
+      "task": 10,
+      "participants": 7928,
+      "answered": 7613,
+      "correct": 4055.0,
+      "mean_time": 75.87876001576251,
+      "median_time": 76.0,
+      "incorrect": 3558.0,
+      "skipped": 315,
+      "solve_rate": 0.5326415342177854,
+      "solve_rate_all": 0.5114783047426842,
+      "skip_rate": 0.039732593340060546,
+      "median_wrong": 76.0,
+      "median_right": 75.0
+    },
+    {
+      "task": 11,
+      "participants": 7928,
+      "answered": 7642,
+      "correct": 3570.0,
+      "mean_time": 72.75412195760272,
+      "median_time": 73.0,
+      "incorrect": 4072.0,
+      "skipped": 286,
+      "solve_rate": 0.4671551949751374,
+      "solve_rate_all": 0.45030272452068615,
+      "skip_rate": 0.036074672048435924,
+      "median_wrong": 72.0,
+      "median_right": 73.0
+    },
+    {
+      "task": 12,
+      "participants": 7928,
+      "answered": 7611,
+      "correct": 4354.0,
+      "mean_time": 77.84798318223623,
+      "median_time": 78.0,
+      "incorrect": 3257.0,
+      "skipped": 317,
+      "solve_rate": 0.5720667454999343,
+      "solve_rate_all": 0.5491927346115035,
+      "skip_rate": 0.03998486377396569,
+      "median_wrong": 77.0,
+      "median_right": 78.0
+    }
+  ],
+  "grades": [
+    {
+      "grade": 5,
+      "participants": 1093,
+      "mean_score": 4.495882891125343,
+      "median_score": 4.0,
+      "mean_duration": 848.5425434583715,
+      "mean_task_time": 73.63461790826841,
+      "mean_answered": 11.522415370539798,
+      "full_completion": 0.6193961573650503,
+      "disconnect_rate": 0.16285452881976212,
+      "schools": 478
+    },
+    {
+      "grade": 6,
+      "participants": 1160,
+      "mean_score": 4.85,
+      "median_score": 5.0,
+      "mean_duration": 847.2948275862069,
+      "mean_task_time": 73.47170236851272,
+      "mean_answered": 11.531896551724138,
+      "full_completion": 0.6198275862068966,
+      "disconnect_rate": 0.16034482758620688,
+      "schools": 503
+    },
+    {
+      "grade": 7,
+      "participants": 1156,
+      "mean_score": 5.257785467128028,
+      "median_score": 5.0,
+      "mean_duration": 846.9385813148789,
+      "mean_task_time": 73.48071720666876,
+      "mean_answered": 11.52508650519031,
+      "full_completion": 0.6081314878892734,
+      "disconnect_rate": 0.18598615916955016,
+      "schools": 505
+    },
+    {
+      "grade": 8,
+      "participants": 1105,
+      "mean_score": 5.456108597285068,
+      "median_score": 5.0,
+      "mean_duration": 847.0398190045249,
+      "mean_task_time": 73.50789455642396,
+      "mean_answered": 11.523076923076923,
+      "full_completion": 0.6144796380090498,
+      "disconnect_rate": 0.19276018099547512,
+      "schools": 500
+    },
+    {
+      "grade": 9,
+      "participants": 1119,
+      "mean_score": 5.906166219839142,
+      "median_score": 6.0,
+      "mean_duration": 844.7542448614835,
+      "mean_task_time": 73.41003353463138,
+      "mean_answered": 11.503127792672029,
+      "full_completion": 0.5996425379803396,
+      "disconnect_rate": 0.16264521894548703,
+      "schools": 502
+    },
+    {
+      "grade": 10,
+      "participants": 1156,
+      "mean_score": 6.213667820069205,
+      "median_score": 6.0,
+      "mean_duration": 847.6470588235294,
+      "mean_task_time": 73.58310418195799,
+      "mean_answered": 11.521626297577855,
+      "full_completion": 0.6098615916955017,
+      "disconnect_rate": 0.1782006920415225,
+      "schools": 505
+    },
+    {
+      "grade": 11,
+      "participants": 1139,
+      "mean_score": 6.618964003511852,
+      "median_score": 7.0,
+      "mean_duration": 848.6725197541704,
+      "mean_task_time": 73.44665930596572,
+      "mean_answered": 11.556628621597893,
+      "full_completion": 0.6374012291483757,
+      "disconnect_rate": 0.18086040386303776,
+      "schools": 500
+    }
+  ],
+  "regions": [
+    {
+      "region": "Новосибирск",
+      "participants": 777,
+      "mean_score": 5.734877734877735,
+      "median_score": 6.0,
+      "mean_duration": 850.8532818532818,
+      "mean_task_time": 73.86885456885457,
+      "mean_answered": 11.521235521235521,
+      "full_completion": 0.6177606177606177,
+      "disconnect_rate": 0.17245817245817247,
+      "schools": 59,
+      "grade_adjusted_score": 5.700724393678587
+    },
+    {
+      "region": "Москва",
+      "participants": 824,
+      "mean_score": 5.655339805825243,
+      "median_score": 6.0,
+      "mean_duration": 846.2706310679612,
+      "mean_task_time": 73.70899100225556,
+      "mean_answered": 11.479368932038835,
+      "full_completion": 0.5813106796116505,
+      "disconnect_rate": 0.18810679611650485,
+      "schools": 59,
+      "grade_adjusted_score": 5.6769348983997245
+    },
+    {
+      "region": "Екатеринбург",
+      "participants": 745,
+      "mean_score": 5.620134228187919,
+      "median_score": 6.0,
+      "mean_duration": 847.6993288590604,
+      "mean_task_time": 73.46575757575758,
+      "mean_answered": 11.536912751677852,
+      "full_completion": 0.6241610738255033,
+      "disconnect_rate": 0.17852348993288591,
+      "schools": 59,
+      "grade_adjusted_score": 5.6015160069041565
+    },
+    {
+      "region": "Ростов-на-Дону",
+      "participants": 787,
+      "mean_score": 5.59720457433291,
+      "median_score": 6.0,
+      "mean_duration": 854.015247776366,
+      "mean_task_time": 74.02606946209234,
+      "mean_answered": 11.533672172808132,
+      "full_completion": 0.6162642947903431,
+      "disconnect_rate": 0.18424396442185514,
+      "schools": 59,
+      "grade_adjusted_score": 5.563173144660229
+    },
+    {
+      "region": "Санкт-Петербург",
+      "participants": 796,
+      "mean_score": 5.581658291457287,
+      "median_score": 6.0,
+      "mean_duration": 845.1545226130653,
+      "mean_task_time": 73.01876268971118,
+      "mean_answered": 11.575376884422111,
+      "full_completion": 0.6419597989949749,
+      "disconnect_rate": 0.18090452261306533,
+      "schools": 59,
+      "grade_adjusted_score": 5.579989893941127
+    },
+    {
+      "region": "Воронеж",
+      "participants": 792,
+      "mean_score": 5.502525252525253,
+      "median_score": 6.0,
+      "mean_duration": 847.2133838383838,
+      "mean_task_time": 73.37569890827467,
+      "mean_answered": 11.545454545454545,
+      "full_completion": 0.63510101010101,
+      "disconnect_rate": 0.17424242424242425,
+      "schools": 59,
+      "grade_adjusted_score": 5.54330561056544
+    },
+    {
+      "region": "Уфа",
+      "participants": 838,
+      "mean_score": 5.490453460620525,
+      "median_score": 5.0,
+      "mean_duration": 843.6825775656324,
+      "mean_task_time": 73.10222390974181,
+      "mean_answered": 11.540572792362768,
+      "full_completion": 0.630071599045346,
+      "disconnect_rate": 0.15871121718377088,
+      "schools": 59,
+      "grade_adjusted_score": 5.486579019870326
+    },
+    {
+      "region": "Казань",
+      "participants": 811,
+      "mean_score": 5.484586929716399,
+      "median_score": 5.0,
+      "mean_duration": 844.3686806411837,
+      "mean_task_time": 73.54070981080845,
+      "mean_answered": 11.4845869297164,
+      "full_completion": 0.5893958076448829,
+      "disconnect_rate": 0.15536374845869297,
+      "schools": 59,
+      "grade_adjusted_score": 5.516240759879667
+    },
+    {
+      "region": "Краснодар",
+      "participants": 801,
+      "mean_score": 5.430711610486892,
+      "median_score": 5.0,
+      "mean_duration": 845.8339575530587,
+      "mean_task_time": 73.41011172902559,
+      "mean_answered": 11.518102372034956,
+      "full_completion": 0.6179775280898876,
+      "disconnect_rate": 0.17852684144818975,
+      "schools": 59,
+      "grade_adjusted_score": 5.401460882711986
+    },
+    {
+      "region": "Пермь",
+      "participants": 757,
+      "mean_score": 5.376486129458389,
+      "median_score": 5.0,
+      "mean_duration": 848.1281373844122,
+      "mean_task_time": 73.55535473626622,
+      "mean_answered": 11.531043593130779,
+      "full_completion": 0.6023778071334214,
+      "disconnect_rate": 0.178335535006605,
+      "schools": 59,
+      "grade_adjusted_score": 5.395581109564946
+    }
+  ],
+  "devices": [
+    {
+      "device_type": "desktop",
+      "participants": 4710,
+      "mean_score": 5.528662420382165,
+      "median_score": 6.0,
+      "mean_duration": 846.7214437367304,
+      "mean_task_time": 73.46980832743571,
+      "mean_answered": 11.523779193205945,
+      "full_completion": 0.6184713375796178,
+      "disconnect_rate": 0.16963906581740976,
+      "schools": 590,
+      "grade_adjusted_score": 5.532486956458817
+    },
+    {
+      "device_type": "mobile",
+      "participants": 2813,
+      "mean_score": 5.571276217561323,
+      "median_score": 6.0,
+      "mean_duration": 848.8474937788837,
+      "mean_task_time": 73.62513806748609,
+      "mean_answered": 11.529328119445433,
+      "full_completion": 0.6096693921080697,
+      "disconnect_rate": 0.1834340561677924,
+      "schools": 583,
+      "grade_adjusted_score": 5.564852512328385
+    },
+    {
+      "device_type": "tablet",
+      "participants": 405,
+      "mean_score": 5.595061728395062,
+      "median_score": 5.0,
+      "mean_duration": 842.6938271604938,
+      "mean_task_time": 73.06932098765432,
+      "mean_answered": 11.535802469135803,
+      "full_completion": 0.6222222222222222,
+      "disconnect_rate": 0.17530864197530865,
+      "schools": 287,
+      "grade_adjusted_score": 5.60850192203789
+    }
+  ],
+  "disconnects": [
+    {
+      "has_disconnect": false,
+      "participants": 6542,
+      "mean_score": 5.5337817181290125,
+      "median_score": 5.0,
+      "mean_duration": 847.3994191378783,
+      "mean_task_time": 73.51012633210738,
+      "mean_answered": 11.527208804646897,
+      "full_completion": 0.6181595842250076,
+      "disconnect_rate": 0.0,
+      "schools": 590,
+      "grade_adjusted_score": 5.53787053909328
+    },
+    {
+      "has_disconnect": true,
+      "participants": 1386,
+      "mean_score": 5.6103896103896105,
+      "median_score": 6.0,
+      "mean_duration": 846.6594516594516,
+      "mean_task_time": 73.47773386826417,
+      "mean_answered": 11.522366522366521,
+      "full_completion": 0.6031746031746031,
+      "disconnect_rate": 1.0,
+      "schools": 531,
+      "grade_adjusted_score": 5.598458602799045
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis": "H1",
+      "question": "Баллы растут с классом",
+      "test": "Спирмен (односторонний)",
+      "statistic": 0.24574101783407284,
+      "p_value": 1.1323449436516427e-109,
+      "effect": 0.24574101783407284,
+      "effect_metric": "ρ",
+      "n": 7928,
+      "detail": "Положительная ранговая корреляция",
+      "p_holm": 5.6617247182582135e-109,
+      "reject_h0": true
+    },
+    {
+      "hypothesis": "H2",
+      "question": "Неверные ответы быстрее верных",
+      "test": "Вилкоксон (парный, односторонний)",
+      "statistic": 16915893.5,
+      "p_value": 1.6893303356499747e-48,
+      "effect": 0.19413494346318538,
+      "effect_metric": "r рангово-бисериальная",
+      "n": 7617,
+      "detail": "Медиана разности верные − неверные: 3.0 с",
+      "p_holm": 6.757321342599899e-48,
+      "reject_h0": true
+    },
+    {
+      "hypothesis": "H3",
+      "question": "При разрывах баллы ниже",
+      "test": "Манн–Уитни (односторонний)",
+      "statistic": 4603836.5,
+      "p_value": 0.8191333330432861,
+      "effect": 0.015491090315303158,
+      "effect_metric": "r рангово-бисериальная",
+      "n": 7928,
+      "detail": "Средние: с разрывами 5.61, без 5.53",
+      "p_holm": 1.0,
+      "reject_h0": false
+    },
+    {
+      "hypothesis": "H4",
+      "question": "Баллы различаются по устройствам",
+      "test": "Краскел–Уоллис",
+      "statistic": 0.3458231192572131,
+      "p_value": 0.8412120086573328,
+      "effect": 0.0,
+      "effect_metric": "ε² (ранговая)",
+      "n": 7928,
+      "detail": "Групп: 3",
+      "p_holm": 1.0,
+      "reject_h0": false
+    },
+    {
+      "hypothesis": "H5",
+      "question": "Баллы различаются по регионам",
+      "test": "Краскел–Уоллис",
+      "statistic": 9.812657232095711,
+      "p_value": 0.3658636190197888,
+      "effect": 0.00010263415409140077,
+      "effect_metric": "ε² (ранговая)",
+      "n": 7928,
+      "detail": "Групп: 10",
+      "p_holm": 1.0,
+      "reject_h0": false
+    }
+  ],
+  "time_adjusted": {
+    "n": 7617,
+    "median_difference": 0.0,
+    "statistic": 14019699.0,
+    "p_value": 0.7043492446917042
+  },
+  "score_counts": [
+    {
+      "score": 0,
+      "participants": 196
+    },
+    {
+      "score": 1,
+      "participants": 396
+    },
+    {
+      "score": 2,
+      "participants": 644
+    },
+    {
+      "score": 3,
+      "participants": 798
+    },
+    {
+      "score": 4,
+      "participants": 914
+    },
+    {
+      "score": 5,
+      "participants": 1007
+    },
+    {
+      "score": 6,
+      "participants": 997
+    },
+    {
+      "score": 7,
+      "participants": 936
+    },
+    {
+      "score": 8,
+      "participants": 749
+    },
+    {
+      "score": 9,
+      "participants": 586
+    },
+    {
+      "score": 10,
+      "participants": 414
+    },
+    {
+      "score": 11,
+      "participants": 223
+    },
+    {
+      "score": 12,
+      "participants": 68
+    }
+  ],
+  "anomalies": {
+    "count": 72,
+    "min_duration": 18.0,
+    "max_duration": 31.0
+  }
+}
